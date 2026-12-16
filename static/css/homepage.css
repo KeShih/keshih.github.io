@@ -191,7 +191,7 @@ abbr[title] {
   }
 }
 .signature {
-  width: min(260px, 70%);
+  width: min(420px, 90%);
   margin: 0.2em 0 0 auto;
   color: #111;
   opacity: 0;
@@ -202,13 +202,15 @@ abbr[title] {
   .intro-right {
     align-self: flex-start; /* end at the text, not at the photo's height */
   }
-  /* The signature hangs at the right, below the farewell. Its tail may reach
-     down beside the section heading under the intro, which is short and at
-     the left, but the negative margin reserves only that much: the first
-     paper's title, which runs the full width, starts below the signature. */
+  /* The signature hangs at the right, below the farewell, wider than the
+     column: the negative left margin lets it reach left under the photo. The
+     negative bottom margin reserves room only for "Anon", which ends above the
+     first paper's title; the rest hangs beside the short section heading and
+     the short titles of The Last Proof (a long first title would run into
+     the tail of the "y"). */
   .signature {
-    width: 310px;
-    margin: -0.2em 0 -42px auto;
+    width: 520px;
+    margin: 0.15em 0 -70px calc(100% - 520px);
   }
 }
 .signature svg {
