@@ -371,7 +371,7 @@ eleventyExcludeFromCollections: true
       {% endif %}
       <div class="{{ hiddenInSelectedMode }} row pubtypeheader">{{ pub_type.title | safe }}</div>
       {% for paper in pub_type.papers %}
-      {# Papers in a `clear` section (Anon's) start out revealed, never blurred. #}
+      {# Papers in a `clear` section (The Last Proof) start out revealed, never blurred. #}
       <div class="{{ paper.selected }} row cv-entry{% if pub_type.clear %} revealed{% endif %}" id="{{ paper.id }}">
         <input
           type="checkbox"
@@ -408,7 +408,7 @@ eleventyExcludeFromCollections: true
             >{% if paper.pdfHref %}<a href="{{ paper.pdfHref }}">{{ paper.title | safe }}</a
             >{% else %}{{ paper.title | safe }}{% endif %}</cite
           >
-          {% if paper.authors %}
+          {% if paper.authors.length %}
           <ul class="coauthor-list">
             {% for author in paper.authors %}
             <li>

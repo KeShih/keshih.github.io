@@ -31,7 +31,7 @@ interface RawPaper {
   authors?: string[];
   type: string;
   pub?: string;
-  year: number;
+  year?: number;
   bib?: string;
   pdf?: string; // external PDF (e.g. arXiv); defaults to files/papers/<id>.pdf
   show?: string[];
@@ -116,7 +116,7 @@ export default function () {
     pubTypes.push({
       title: typeTitle,
       papers: typePapers.map((p) => buildPaper(p, meta)),
-      clear: typeKey === "anon", // Anon's work, not mine
+      clear: typeKey === "last", // The Last Proof comes after the theory
       theoryCaption: false,
     });
   }

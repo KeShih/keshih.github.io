@@ -47,8 +47,8 @@
   font-family: KaTeX_Main, "LM Roman Accents", "Times New Roman", serif;
 }
 
-/* "Anon" in the Anon Manuscripts heading, and the names listed under smallCaps in
-   pub.yaml (Anon Chihaya): capitals as written, small capitals for the rest. */
+/* The names listed under smallCaps in pub.yaml (Anon Chihaya): capitals as
+   written, small capitals for the rest. */
 .small-caps {
   font-variant: small-caps;
 }

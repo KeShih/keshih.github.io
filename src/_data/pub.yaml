@@ -20,12 +20,12 @@ people:
   Jincheng Guan:
   Bohan Wang:
 
-# authors whose names are set in small caps, like "Anon" in its heading
+# authors whose names are set in small caps
 smallCaps: [Anon Chihaya]
 
 # sections, in the order they are listed on the homepage
 types:
-  anon: '<span><span class="small-caps">Anon</span> Manuscripts</span>' # one outer span, so the flex row keeps the space
+  last: The Last Proof
   conference: Conference Publications
   journal : Journal Publications
   manuscript: Preprints
@@ -39,11 +39,11 @@ selectedMode: false
 # id: the unique identifier
 # title: title of the article
 # authors: a list of authors
-# type: conference, journal, manuscript, anon or thesis
+# type: conference, journal, manuscript, last or thesis
 # pub: abbreviation of the conference name or publication
-# year: the publication year
+# year: the publication year (optional)
 # bib: this overloads everything to show as the bibliography line
-# show: d means document, p means presentation, a means abstract
+# show: d means document, p means presentation, a means abstract (omit: no PDF)
 # notes: a list of notes
 # dedication: a dedication, appends to the abstract
 # abstract: the abstract of the paper
@@ -53,20 +53,26 @@ selectedMode: false
 # pub + year
 # bib allow user to add extra information
 
-# anon manuscripts
+# the last proof, still to be added (no PDFs)
+---
+id: jerrum-conjecture
+title: "A Proof of Jerrum's Conjecture"
+type: last
+bib: To be added.
 
 ---
-id: er-zero-freeness
-show: [d]
-title: "Zero-Freeness and Deterministic Counting on Erdős–Rényi Random Graphs"
-authors: [Anon Chihaya]
-type: anon
-year: 2026
-bib: 2026, Manuscript.
+id: subkpart
+title: Minimum Submodular $k$-Partition
+type: last
+bib: To be added.
+
+---
+id: critical-ising
+title: An FPTAS for the Critical Ising Model
+type: last
+bib: To be added.
 notes:
- - 'A [Lean 4 formalization](https://github.com/KeShih/ER-zero-freeness) of the zero-freeness results is available.'
-abstract: >
-    We establish complex zero-freeness and deterministic fully polynomial-time approximation schemes (FPTASes) for spin systems on the Erdős–Rényi random graph $G(n,d/n)$. For the antiferromagnetic $q$-state Potts model ($q\ge3$) with $d<d_2(q)\sim2q\log q$, the partition function is with high probability zero-free on a fixed-width neighborhood of $[0,1]$, including proper $q$-colorings at $z=0$; this yields a deterministic FPTAS for $q\ge(1/2+\eta)d/\log d$ (fixed $\eta>0$, large $d$), and, combined with the Achlioptas–Naor noncolorability bound, a deterministic FPTAS for counting proper $q$-colorings for all but at most one integer $q$ at each fixed $d>0$. An appendix extends the zero-freeness and the FPTAS up to the Erdős–Rényi condensation threshold of the Potts model, including proper colorings. For the zero-field Ising antiferromagnet and the zero-field Viana–Bray diluted spin glass on $G(n,d/n)$, we likewise obtain fixed-width zero-free neighborhoods and deterministic FPTASes up to their Kesten–Stigum thresholds. Dividing out each graph's forest weight removes the order-$\sqrt n$ fluctuations of the log-partition function caused by the random number of edges; complex moment bounds and Poisson short-cycle Taylor truncations then transfer nonvanishing from an explicit random cycle model, compensated where necessary, while connected-set Möbius inversion and Cayley's tree bound handle unbounded degrees in Barvinok interpolation.
+ - What about the hard-core model? We have a QPTAS, but an FPTAS?
 
 # conference publications
 ---
@@ -189,6 +195,19 @@ year: 2026
 bib: 2026, Preprint.
 abstract: >
     Given a real-valued submodular function on a finite ground set, the minimum $k$-partition problem asks for a partition into $k$ nonempty parts minimizing the sum of their function values. We give a polynomial-time algorithm for $k=5$. The idea follows directly from the previous $k=4$ result, where there is precisely one obstruction for generalizing it to $k=5$. We show the special case can be handled by reasoning about a restricted family of $3$-partitions.
+
+---
+id: er-zero-freeness
+show: [d]
+title: "Zero-Freeness and Deterministic Counting on Erdős–Rényi Random Graphs"
+authors: [Anon Chihaya]
+type: manuscript
+year: 2026
+bib: 2026, Manuscript.
+notes:
+ - 'A [Lean 4 formalization](https://github.com/KeShih/ER-zero-freeness) of the zero-freeness results is available.'
+abstract: >
+    We establish complex zero-freeness and deterministic fully polynomial-time approximation schemes (FPTASes) for spin systems on the Erdős–Rényi random graph $G(n,d/n)$. For the antiferromagnetic $q$-state Potts model ($q\ge3$) with $d<d_2(q)\sim2q\log q$, the partition function is with high probability zero-free on a fixed-width neighborhood of $[0,1]$, including proper $q$-colorings at $z=0$; this yields a deterministic FPTAS for $q\ge(1/2+\eta)d/\log d$ (fixed $\eta>0$, large $d$), and, combined with the Achlioptas–Naor noncolorability bound, a deterministic FPTAS for counting proper $q$-colorings for all but at most one integer $q$ at each fixed $d>0$. An appendix extends the zero-freeness and the FPTAS up to the Erdős–Rényi condensation threshold of the Potts model, including proper colorings. For the zero-field Ising antiferromagnet and the zero-field Viana–Bray diluted spin glass on $G(n,d/n)$, we likewise obtain fixed-width zero-free neighborhoods and deterministic FPTASes up to their Kesten–Stigum thresholds. Dividing out each graph's forest weight removes the order-$\sqrt n$ fluctuations of the log-partition function caused by the random number of edges; complex moment bounds and Poisson short-cycle Taylor truncations then transfer nonvanishing from an explicit random cycle model, compensated where necessary, while connected-set Möbius inversion and Cayley's tree bound handle unbounded degrees in Barvinok interpolation.
 
 ---
 id: potts-ci
