@@ -59,12 +59,16 @@ id: jerrum-conjecture
 title: "A Proof of Jerrum's Conjecture"
 type: last
 bib: To be added.
+notes:
+ - 'A [Lean 4 formalization](https://github.com/KeShih/proper-coloring-rapid-mixing) is available.'
 
 ---
 id: subkpart
 title: Minimum Submodular $k$-Partition
 type: last
 bib: To be added.
+notes:
+ - 'A [Lean 4 formalization](https://github.com/KeShih/submodular-k-partition) is available.'
 
 ---
 id: critical-ising
@@ -73,6 +77,7 @@ type: last
 bib: To be added.
 notes:
  - What about the hard-core model? We have a QPTAS, but an FPTAS?
+ - 'A partial [Lean 4 formalization](https://github.com/KeShih/critical-counting) is available.'
 
 # conference publications
 ---
