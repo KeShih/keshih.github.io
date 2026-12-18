@@ -76,7 +76,7 @@ title: An FPTAS for the Critical Ising Model
 type: last
 bib: To be added.
 notes:
- - 'A partial [Lean 4 formalization](https://github.com/KeShih/critical-counting) is available. What about the hard-core model? We have a QPTAS, but an FPTAS?'
+ - 'A [Lean 4 formalization](https://github.com/KeShih/critical-counting) is available. What about the hard-core model? We have a QPTAS, also [formalized in Lean 4](https://github.com/KeShih/critical-counting#lean-verification-of-the-hard-core-result), but an FPTAS?'
 
 # conference publications
 ---
