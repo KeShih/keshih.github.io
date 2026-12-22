@@ -141,4 +141,132 @@
 }
 abbr[title] {
   text-decoration: none;
+}.avatar {
+  position: relative;
+  display: inline-block;
+  max-width: 95%;
+  border: 0;
+}
+.avatar img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+.avatar:hover img,
+.avatar:focus-visible img {
+  transform: scale(1.03);
+}
+.avatar-bubble {
+  position: absolute;
+  left: 50%;
+  bottom: 4%;
+  transform: translate(-50%, 6px);
+  padding: 0.35em 0.8em;
+  border-radius: 1em;
+  background: #fff;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-size: 0.8em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.avatar:hover .avatar-bubble,
+.avatar:focus-visible .avatar-bubble,
+.avatar.peek .avatar-bubble {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .avatar img,
+  .avatar-bubble {
+    transition: none;
+  }
+  .avatar:hover img,
+  .avatar:focus-visible img {
+    transform: none;
+  }
+}
+.signature {
+  width: min(420px, 90%);
+  margin: 0.2em 0 0 auto;
+  color: #111;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+@media screen and (min-width: 114ex) {
+  .intro-right {
+    align-self: flex-start; /* end at the text, not at the photo's height */
+  }
+  /* The signature hangs at the right, below the farewell, wider than the
+     column: the negative left margin lets it reach left under the photo. The
+     negative bottom margin reserves room only for "Anon", which ends above the
+     first paper's title; the rest hangs beside the short section heading and
+     the short titles of The Last Proof (a long first title would run into
+     the tail of the "y"). */
+  .signature {
+    width: 520px;
+    margin: 0.15em 0 -70px calc(100% - 520px);
+  }
+}
+.signature svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.signature.signing {
+  opacity: 1;
+}
+/* once written and held, the ink softly lifts and dissolves */
+.signature.signing.fading {
+  opacity: 0;
+  filter: blur(3px);
+  transform: translateY(-6px);
+  transition: opacity 2s cubic-bezier(0.4, 0, 0.2, 1),
+    filter 2s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .signature.signing.fading {
+    filter: none;
+    transform: none;
+    transition: opacity 2s;
+  }
+}
+
+/* The farewell above the signature, in a Japanese rounded-serif face (loaded in
+   index.njk); it falls back to the body face. */
+.farewell {
+  margin-top: 0.5em; /* a gap, so it is not read as one more line of the bio */
+  font-family: "Kiwi Maru", KaTeX_Main, "Times New Roman", serif;
+}
+
+/* Goodbye, theory: a paper is blurred until its first click (index.njk adds
+   .revealed). Only under html.js, so the list stays readable without script. */
+.cv-entry {
+  transition: filter 0.4s ease, opacity 0.4s ease;
+}
+.js .cv-entry:not(.revealed) {
+  filter: blur(3px);
+  opacity: 0.6;
+  cursor: pointer;
+}
+.js .cv-entry:not(.revealed) > * {
+  pointer-events: none; /* the first click only clears; it follows no link */
+}
+@media (prefers-reduced-motion: reduce) {
+  .cv-entry {
+    transition: none;
+  }
+}
+@media print {
+  .js .cv-entry:not(.revealed) {
+    filter: none;
+    opacity: 1;
+  }
 }
