@@ -19,6 +19,8 @@ people:
   Yuan Chen:
   Jincheng Guan:
   Bohan Wang:
+  Zhidan Li:
+  Kuan Yang:
 
 # authors whose names are set in small caps
 smallCaps: [Anon Chihaya]
@@ -203,15 +205,17 @@ abstract: >
 ---
 id: er-zero-freeness
 show: [d]
-title: "Zero-Freeness and Deterministic Counting on Erdős–Rényi Random Graphs"
-authors: [Anon Chihaya]
+title: "Zero-Freeness and FPTAS for Potts Antiferromagnets on Sparse Erdős–Rényi Random Graphs under Condensation"
+authors: [Zhidan Li, Shuai Shao, Ke Shi, Kuan Yang]
 type: manuscript
 year: 2026
 bib: 2026, Manuscript.
 notes:
- - 'A [Lean 4 formalization](https://github.com/KeShih/ER-zero-freeness) of the zero-freeness results is available.'
+ - 'The earlier manuscript [Zero-Freeness and Deterministic Counting on Erdős–Rényi Random Graphs](/files/papers/er-zero-freeness-anon.pdf), signed Anon Chihaya, remains available, with a [Lean 4 formalization](https://github.com/KeShih/ER-zero-freeness) of its zero-freeness results.'
 abstract: >
-    We establish complex zero-freeness and deterministic fully polynomial-time approximation schemes (FPTASes) for spin systems on the Erdős–Rényi random graph $G(n,d/n)$. For the antiferromagnetic $q$-state Potts model ($q\ge3$) with $d<d_2(q)\sim2q\log q$, the partition function is with high probability zero-free on a fixed-width neighborhood of $[0,1]$, including proper $q$-colorings at $z=0$; this yields a deterministic FPTAS for $q\ge(1/2+\eta)d/\log d$ (fixed $\eta>0$, large $d$), and, combined with the Achlioptas–Naor noncolorability bound, a deterministic FPTAS for counting proper $q$-colorings for all but at most one integer $q$ at each fixed $d>0$. An appendix extends the zero-freeness and the FPTAS up to the Erdős–Rényi condensation threshold of the Potts model, including proper colorings. For the zero-field Ising antiferromagnet and the zero-field Viana–Bray diluted spin glass on $G(n,d/n)$, we likewise obtain fixed-width zero-free neighborhoods and deterministic FPTASes up to their Kesten–Stigum thresholds. Dividing out each graph's forest weight removes the order-$\sqrt n$ fluctuations of the log-partition function caused by the random number of edges; complex moment bounds and Poisson short-cycle Taylor truncations then transfer nonvanishing from an explicit random cycle model, compensated where necessary, while connected-set Möbius inversion and Cayley's tree bound handle unbounded degrees in Barvinok interpolation.
+    We study deterministic approximate counting for the $q$-state Potts antiferromagnet on sparse Erdős–Rényi random graphs $G(n,d/n)$. Fix an integer $q\ge2$ and a rational edge weight $w\in[0,1]$, with $q\ge3$ if $w=0$. We give a fully polynomial-time approximation scheme (FPTAS) for the partition function with high probability for every fixed $d$ below the condensation threshold $d_{\mathrm{cond}}(q,w)$. In particular, for any fixed $\eta>0$ and all sufficiently large constants $d$, we obtain an FPTAS for counting proper $q$-colorings whenever $q\ge(1+\eta)d/(2\log d)$. This improves the bound $q\ge(2+\eta)d$ of Li and Yang (2026) by a logarithmic factor.
+    <br />
+    Our main technical result is that, with high probability, the partition function has no zeros in a constant neighborhood of the interval $[w,1]$ in the complex plane. We first establish exponential concentration of the overlap in the planted model. Extending the small subgraph conditioning approach for random regular graphs, we show that locally the normalized partition function converges in distribution to a nonvanishing random analytic function determined by short cycles. Finally, we bound the number of small connected induced subgraphs of $G(n,d/n)$ to implement Barvinok's interpolation method in polynomial time. We also obtain zero-freeness and deterministic approximate counting results for the Ising antiferromagnet and the Viana–Bray model.
 
 ---
 id: potts-ci
