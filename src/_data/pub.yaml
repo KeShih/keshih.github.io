@@ -55,7 +55,7 @@ selectedMode: false
 # pub + year
 # bib allow user to add extra information
 
-# the last proof, still to be added (no PDFs)
+# the last proof: three papers still to be added (no PDFs), and a byproduct
 ---
 id: jerrum-conjecture
 title: "A Proof of Jerrum's Conjecture"
@@ -79,6 +79,32 @@ type: last
 bib: To be added.
 notes:
  - 'A [Lean 4 formalization](https://github.com/KeShih/critical-counting) is available. What about the hard-core model? We have a QPTAS, also [formalized in Lean 4](https://github.com/KeShih/critical-counting#lean-verification-of-the-hard-core-result), but an FPTAS?'
+
+---
+id: ising-all-in-one
+show: [d]
+pdf: https://hexagonmath.org/pdf/2612.06108v1
+title: The Ising Model All in One
+authors: [Ke Shi, Shuai Shao]
+type: last
+year: 2026
+bib: 2026, Preprint.
+notes:
+ - 'A byproduct, available on [Hexagon](https://hexagonmath.org/2612.06108v1).'
+abstract: >
+    Following the edge-deletion approach of Shao and Shi, we derive five results for the ferromagnetic Ising model from a single recursion equipped with a stability property: inserting an edge updates ratios of partition functions by a map that preserves the right half-plane.
+    <br />
+    (1) Lee–Yang zeros. All zeros lie on the unit circle, and they are simple if the edges with $\beta_e>1$ connect $G$.
+    <br />
+    (2) Strong spatial mixing. Degree-free bounds for edge ratios and random-cluster marginals.
+    <br />
+    (3) Spectral independence. A degree-free bound on the total influence of one random-cluster edge on all others.
+    <br />
+    (4) Deterministic counting. A Weitz-type FPTAS at bounded degree.
+    <br />
+    (5) Optimal mixing and perfect sampling. By a new entropy argument, random-cluster dynamics mix in $\Theta(m\log(m/\varepsilon))$ steps uniformly for all degrees, and exact Ising spins take $O(n+m\log m)$ expected time.
+    <br />
+    In (2)–(5) the fields satisfy $|\lambda_v|\le\lambda_{\max}<1$, with $\lambda_v\ge0$ for random clusters and sampling. In (5) the graph has $n$ vertices and $m$ edges, the open probabilities satisfy $p_e\ge p_{\min}>0$, and the constants depend only on $\lambda_{\max}$ and $p_{\min}$.
 
 # conference publications
 ---
