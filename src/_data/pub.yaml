@@ -27,7 +27,7 @@ smallCaps: [Anon Chihaya]
 
 # sections, in the order they are listed on the homepage
 types:
-  last: The Last Proof
+  last: '[The Last Proof](https://github.com/KeShih/the-last-proof)'
   conference: Conference Publications
   journal : Journal Publications
   manuscript: Preprints

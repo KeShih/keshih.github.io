@@ -114,7 +114,7 @@ export default function () {
     const typePapers = papers.filter((p) => p.type === typeKey);
     if (typePapers.length === 0) continue;
     pubTypes.push({
-      title: typeTitle,
+      title: renderInline(typeTitle),
       papers: typePapers.map((p) => buildPaper(p, meta)),
       clear: typeKey === "last", // The Last Proof comes after the theory
       theoryCaption: false,
